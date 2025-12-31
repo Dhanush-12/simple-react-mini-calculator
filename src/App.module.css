@@ -1,0 +1,9 @@
+.calculator {
+    border: 1px solid rgba(43, 39, 39, 0.423);
+    width: 300px;
+    border-radius: 5px;
+    margin: 7% 40%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
